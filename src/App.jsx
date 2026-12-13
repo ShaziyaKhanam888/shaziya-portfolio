@@ -26,7 +26,6 @@ const PORTFOLIO_DATA = {
   skills: [
     "React.js",
     "Next.js",
-    "TypeScript",
     "JavaScript (ES6+)",
     "Java",
     "Tailwind CSS",
