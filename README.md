@@ -1,16 +1,21 @@
-# React + Vite
+ # Shaziya Khanam — Frontend Developer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Personal portfolio built with **React**, **Vite**, and **Tailwind CSS** to showcase my frontend engineering experience, UI projects, and technical stack for remote roles.
 
-Currently, two official plugins are available:
+## Tech Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Core:** React.js, JavaScript (ES6+), HTML5, CSS3
+- **Styling & Routing:** Tailwind CSS, React Router
+- **Tooling & Deployment:** Vite, Git & GitHub, Netlify
 
-## React Compiler
+## Highlights
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Experience Section:** Covers production React/React Router maintenance at TimesAspire and frontend deliverables from CodeAlpha.
+- **Featured Projects:** Product Admin Dashboard and Course Explorer Web App with live demo and repository links.
+- **Direct Contact Actions:** One-click email copy with confirmation state plus a Gmail compose shortcut.
 
-## Expanding the Oxlint configuration
+## Local Development
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+```bash
+npm install
+npm run dev
